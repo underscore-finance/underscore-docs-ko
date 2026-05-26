@@ -311,7 +311,7 @@ Underscore 위에 구축할 준비가 되었거나, 금융 인프라의 미래�
 
 ### 연결하기
 
-- **Discord 커뮤니티**: 개발자 토론에 참여하세요 [discord.gg/Y6PWmndNaC](https://discord.gg/Y6PWmndNaC)
+- **Discord 커뮤니티**: 개발자 토론에 참여하세요 [discord.gg/hightop](https://discord.gg/hightop)
 - **업데이트 팔로우**: Twitter/X [@underscore_hq](https://x.com/underscore_hq)
 - **GitHub**: 코드 살펴보기 [github.com/underscore-finance](https://github.com/underscore-finance/underscore-protocol)
 
