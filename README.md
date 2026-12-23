@@ -236,7 +236,7 @@ Underscore 인프라 위에 구축할 수 있도록 스마트 컨트랙트 아�
 
 ## 커뮤니티 및 지원
 
-- **Discord**: [discord.gg/hightop](https://discord.gg/hightop)
+- **Discord**: [discord.gg/Y6PWmndNaC](https://discord.gg/Y6PWmndNaC)
 - **Twitter/X**: [@underscore_hq](https://x.com/underscore_hq)
 - **GitHub**: [github.com/underscore-finance](https://github.com/underscore-finance/underscore-protocol)
 
